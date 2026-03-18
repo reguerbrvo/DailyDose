@@ -6,6 +6,7 @@
 - Alejandro de Olózaga Ramírez
 - Laura Lizhi Herrera Negrín
 - Mohamed Oulad Haroun Zarkik
+- Raul Reguera Bravo
 
 
 ## Description
